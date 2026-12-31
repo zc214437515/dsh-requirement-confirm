@@ -1,0 +1,9 @@
+# 需求澄清确认官 bundle patch.
+# `dsh plugin --profile <name> add <包>` appends this package to
+# `dsh.profile.bundles`; the profile boot merges this row, which mounts the
+# Host half (LLM optimize route, /requirement-confirm/api/* routes, and the
+# clarity_ask / clarity_confirm_understanding tools). The Client half is
+# served through package.json `dsh.client`.
+- insert:
+    - id: dsh-requirement-confirm
+      name: dsh-requirement-confirm
