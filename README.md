@@ -31,8 +31,14 @@ DSH 网页端插件，在「发消息前」和「模型动手前」各加一道�
    dsh plugin --profile <profile> add /绝对路径/dsh-requirement-confirm-0.1.0.tgz
    ```
    也可以让对方解压 tgz 后，把安装源指向解压出来的目录绝对路径。安装源必须是绝对路径（tar 包或目录均可）。
-2. **放到 GitHub（公开分享，别人可下载）**
-   新建仓库并推送本目录，打一个 Release 并把 tgz 作为附件上传。对方安装源可以填 Release 的 tgz 直链（`https://…/dsh-requirement-confirm-0.1.0.tgz`）或仓库地址（`github:你的用户名/仓库名`）。从 Git 安装需要对方电脑能访问 GitHub 且装有 git。建议在仓库的 Releases 里固定一个版本号，避免每次改动都要重新安装。
+2. **从 GitHub 安装（已发布，公开可下载）**
+   - 仓库：<https://github.com/zc214437515/dsh-requirement-confirm>
+   - Release：<https://github.com/zc214437515/dsh-requirement-confirm/releases/tag/v0.1.0>
+   - 在 DSH 里添加插件，安装源填 `github:zc214437515/dsh-requirement-confirm`
+   - 或填 Release 的 tgz 直链：
+     `https://github.com/zc214437515/dsh-requirement-confirm/releases/download/v0.1.0/dsh-requirement-confirm-0.1.0.tgz`
+   - 不想用 Git 安装时，可在 Release 页直接下载 `dsh-requirement-confirm-0.1.0.tgz`（或 `.zip`），解压后用目录/包文件的绝对路径安装。
+   从 Git 安装需要对方电脑能访问 GitHub 且装有 git。
 3. **发布到 npm（安装源只需一个包名）**
    在仓库根目录执行 `npm publish`（需已有 npm 账号并登录，包名 `dsh-requirement-confirm` 必须未被占用；已被占用时改成自己的作用域名，例如 `@yourname/dsh-requirement-confirm`，同时修改 `package.json` 的 `name` 与 `cordis.patch.yml` 的 `name`）。发布后对方安装源直接填包名即可。
 
